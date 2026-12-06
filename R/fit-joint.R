@@ -102,7 +102,7 @@ fit_joint_sommer <- function(wide, response_dense, response_point, treat, block,
 #' say): conditioning is then on the deviations from each layer's own
 #' treatment means, so the auxiliary layer cannot absorb the treatment effect
 #' of the response. This is the model-based counterpart of centring a
-#' covariate within plots (Piepho et al.), and it needs no centring by hand.
+#' covariate within plots, and it needs no centring by hand.
 #' For a pre-treatment layer the extra treatment terms cost a few degrees of
 #' freedom and nothing else.
 #'
@@ -163,10 +163,6 @@ fit_joint_sommer <- function(wide, response_dense, response_point, treat, block,
 #' fitted, strip trials leave almost no between-strip variation, the plot-level
 #' covariance sits on the boundary, and the fit converged in about half of
 #' simulated trials without improving precision.
-#'
-#' @references
-#' Piepho, H.-P. et al. (2026). Improving yield estimates in on-farm
-#' experiments using vegetation indices as covariates. Manuscript under review.
 #'
 #' @seealso [fit_integrated_kriged()] for the dense-response, sparse-covariate
 #'   case.
